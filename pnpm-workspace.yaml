@@ -1,0 +1,9 @@
+packages:
+  - 'apps/*'
+  - 'server'
+  - 'packages/*'
+# pnpm拦截下面两个包的原因是因为 pnpm 默认不信任依赖的安装脚本
+allowBuilds:
+  '@prisma/engines': true
+  msgpackr-extract: false
+  prisma: true

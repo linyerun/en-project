@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "concurrently": "^10.0.7",
+    "dayjs": "^1.11.23",
+    "md5": "^2.3.0"
+  },
+  "scripts": {
+    "web": "pnpm --filter @en/web dev",
+    "srv": "pnpm --filter @en/server srv:dev",
+    "ai": "pnpm --filter @en/server ai:dev",
+    "all": "concurrently \"pnpm run web\" \"pnpm run srv\" \"pnpm run ai\""
+  },
+  "devDependencies": {
+    "@types/md5": "^2.3.6"
+  }
+}
